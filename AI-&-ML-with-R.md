@@ -5,3 +5,4 @@
 [Top R Packages for Machine Learning](https://www.kdnuggets.com/2017/02/top-r-packages-machine-learning.html)
 
 [Machine Learning & Statistical Learning](https://cran.r-project.org/web/views/MachineLearning.html)
+[A Short Introduction to the caret Package](https://cran.r-project.org/web/packages/caret/vignettes/caret.html)
