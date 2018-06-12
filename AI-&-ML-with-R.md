@@ -8,4 +8,7 @@
 
 [A Short Introduction to the caret Package](https://cran.r-project.org/web/packages/caret/vignettes/caret.html)
 
+### NonParametric Methods
 [R Programming/Nonparametric Methods](https://en.wikibooks.org/wiki/R_Programming/Nonparametric_Methods)
+
+[Nonparametric methods ](http://personal.psu.edu/drh20/R/np.html)
