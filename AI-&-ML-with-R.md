@@ -7,3 +7,5 @@
 [Machine Learning & Statistical Learning](https://cran.r-project.org/web/views/MachineLearning.html)
 
 [A Short Introduction to the caret Package](https://cran.r-project.org/web/packages/caret/vignettes/caret.html)
+
+[R Programming/Nonparametric Methods](https://en.wikibooks.org/wiki/R_Programming/Nonparametric_Methods)
