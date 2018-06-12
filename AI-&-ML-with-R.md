@@ -3,3 +3,5 @@
 [What's the difference between data science, machine learning, and artificial intelligence?](http://varianceexplained.org/r/ds-ml-ai/)
 
 [Top R Packages for Machine Learning](https://www.kdnuggets.com/2017/02/top-r-packages-machine-learning.html)
+
+[Machine Learning & Statistical Learning](https://cran.r-project.org/web/views/MachineLearning.html)
