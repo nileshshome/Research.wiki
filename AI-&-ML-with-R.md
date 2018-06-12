@@ -1,3 +1,5 @@
 [10 R packages for Machine Learning](http://bigdata-madesimple.com/10-r-packages-machine-learning/)
 
 [What's the difference between data science, machine learning, and artificial intelligence?](http://varianceexplained.org/r/ds-ml-ai/)
+
+[Top R Packages for Machine Learning](https://www.kdnuggets.com/2017/02/top-r-packages-machine-learning.html)
